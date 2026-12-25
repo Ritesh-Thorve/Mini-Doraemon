@@ -14,7 +14,15 @@ export function HomePage() {
         I also write about security research, vulnerability discovery,
         web security, and Android security. If you want to contact me,
         let's contact via
-        <a href="mailto:riteshthorve001@gmail.com" class="accent"><span style="color: #e5c07b;"><u>email.</u></span></a>
+        <a
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=riteshthorve001@gmail.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="accent"
+    style={{ color: "#e5c07b" }}
+>
+    <u>email.</u>
+</a>
     </p>
 </div>
     `;
